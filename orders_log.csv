@@ -1,0 +1,5 @@
+OrderID,Customer,SKU,Qty,UnitPrice_INR,Total_INR,Status
+ORD-901,Anita Deshmukh,SKU-101,1,4299,4299,Delivered
+ORD-902,Rohan Kulkarni,SKU-104,3,1150,3450,Shipped
+ORD-903,Meera Joshi,SKU-105,1,3650,3650,Confirmed
+ORD-904,Vikramaditya Rao,SKU-103,2,899,1798,Pending

@@ -1,0 +1,16 @@
+BUSINESS: SHRSH Commerce & Operations (Nagpur, Maharashtra)
+SUPPORT HOURS: Monday–Saturday, 9:30 AM – 6:30 PM IST
+CONTACT EMAIL: ops@shrsh-demo.example
+
+CATALOG & INVENTORY
+- SKU-101 | Thermal Receipt Printer (80mm USB+BT) | Price: INR 4,299 | Stock: 14 | Reorder Threshold: 6 | Category: POS Hardware
+- SKU-102 | Wireless Barcode Scanner (2D QR) | Price: INR 2,499 | Stock: 6 | Reorder Threshold: 5 | Category: POS Hardware
+- SKU-103 | Heavy-Duty Corrugated Mailer Pack (50 pcs) | Price: INR 899 | Stock: 4 | Reorder Threshold: 10 | Category: Packaging
+- SKU-104 | Smart Label Rolls (Pack of 12) | Price: INR 1,150 | Stock: 22 | Reorder Threshold: 8 | Category: Consumables
+- SKU-105 | Countertop Cash Drawer (Steel) | Price: INR 3,650 | Stock: 9 | Reorder Threshold: 4 | Category: POS Hardware
+
+POLICIES
+- Shipping: Dispatched within 24 business hours for in-stock SKUs; free shipping on orders above INR 3,000.
+- Returns & Replacements: 7-day replacement warranty for manufacturing defects or transit damage with unboxing note; unopened consumables eligible within 5 days.
+- Low-Stock Rule: Any SKU where stock <= Reorder Threshold must be flagged as LOW STOCK / REORDER REQUIRED.
+- Order Confirmation: Verify SKU availability first, compute subtotal (Price * Qty), apply shipping rule, and reserve/decrement stock in the working state.
